@@ -1,0 +1,6 @@
+{
+  "name": "AI Business Intelligence Assistant",
+  "description": "Enterprise AI Business Intelligence platform for natural-language SQL analytics, machine learning forecasting, anomaly detection, customer segmentation, and automated executive reporting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
